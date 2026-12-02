@@ -1,0 +1,10 @@
+# Keeps development files and local secrets out of the Docker build context.
+.git
+.github
+.venv
+__pycache__
+.pytest_cache
+tests
+requirements-dev.txt
+README.md
+.env

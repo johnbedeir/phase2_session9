@@ -1,0 +1,7 @@
+# Ignores local Python, test, environment, and editor files.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
